@@ -1,0 +1,11 @@
+{
+    "name":"cpanel",
+    "title": "Cpanel Plugin",
+    "version": "1.0.0",
+    "description":"Cpanel Plugin by Navicosoft",
+    "author":"Navicosoft Inc.",
+    "type":"server",
+    "logo": "https://www.navicosoft.com/wp-content/uploads/2022/08/favicon.webp",
+    "docs_url": "https://navicosoft.com",
+    "support_url": "https://navicosoft.com"
+}
